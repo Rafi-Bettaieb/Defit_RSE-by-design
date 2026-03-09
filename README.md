@@ -22,7 +22,7 @@ Notre plateforme propose :
 - **Marewane** — Leader, chef de projet
 
 ### 💻 Front-end (Vue.js, Vite, TailwindCSS)
-- **Habib** — Maquettes, intégration & layout
+- **Habib** — Maquettes, intégration & layout & interactions & quiz
 - **Iliasse** — Logique UI, interactions & quiz
 - **Yassine** — Accessibilité, expérience utilisateur
 
